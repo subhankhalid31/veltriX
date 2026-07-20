@@ -1,0 +1,71 @@
+:root {
+  /* Color tokens */
+  --ink: #101a2b;
+  --ink-soft: #1c2c46;
+  --navy: #16223a;
+  --navy-light: #223252;
+  --parchment: #f4f1e8;
+  --parchment-dim: #e8e3d4;
+  --paper: #fbf9f2;
+  --brass: #b08d4f;
+  --brass-light: #d1b378;
+  --rule: #d8d2bd;
+  --ink-text: #1c1c1c;
+  --muted: #6b6858;
+  --red-stamp: #a3352b;
+  --green-stamp: #3d6b4f;
+  --amber-stamp: #a06a1f;
+  --blue-stamp: #2c4a72;
+
+  /* Type */
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", monospace;
+
+  --radius: 3px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--ink);
+  color: var(--ink-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--brass-light);
+  color: var(--ink);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
