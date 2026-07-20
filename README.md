@@ -279,6 +279,6 @@ Not built in this pass, but worth planning for if you're taking this to market:
   checked into this repo (~13MB) so the app works offline out of the box.
   If you ever need to update them, re-download the matching set of files
   from the [vladmandic/face-api model directory](https://github.com/vladmandic/face-api/tree/master/model)
-  — keep the detector, landmark, and recognition models on the same release
+  — keep the detector , landmark, and recognition models on the same release
   to avoid a descriptor-dimension mismatch.
 
