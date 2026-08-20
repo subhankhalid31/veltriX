@@ -1,4 +1,4 @@
-# Case Registry — Law Enforcement System
+# Case Registry — Law Enforcement System.
 
 A full rebuild of the original JavaFX desktop lab project as a proper web application:
 **React (Vite) frontend + Node.js/Express REST API + SQLite database.**
